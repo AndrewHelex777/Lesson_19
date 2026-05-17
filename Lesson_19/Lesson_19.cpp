@@ -15,3 +15,8 @@ double avg()
 {
     return 2.55;
 }
+
+void min()
+{
+    cout << "Min";
+}
