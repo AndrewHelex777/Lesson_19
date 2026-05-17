@@ -15,3 +15,13 @@ int main()
 {
     cout << "Hello World!\n";
 }
+
+double avg()
+{
+    return 2.55;
+}
+
+void min()
+{
+    cout << "Min";
+}
