@@ -5,3 +5,8 @@ int main()
 {
     cout << "Hello World!\n";
 }
+
+void FillArray()
+{
+
+}
